@@ -1,0 +1,1 @@
+The Coordinates3d class is a convenient class for handling carthesian/spherical 3d coordinates.
