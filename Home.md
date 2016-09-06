@@ -2,8 +2,7 @@ The **PY**thon **CL**oud c**AM**era **STER**eo analysis system is a Python modul
 
 This includes:
 * **camera calibration**
-    * adjusting to north
-    * finding the zenith pixel
+    * rotating the camera system by three euler angles
     * fitting a radial distortion model
 * **image rectification**
 * **cloud detection**
@@ -11,4 +10,3 @@ This includes:
     * cloud matching
 * **triangulation**
     * cloud height
-    * wind speed
